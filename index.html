@@ -295,7 +295,7 @@ submitBtn.addEventListener("click", function(event) {
 
   setTimeout(() => {
       const notification = document.getElementById("notification");
-      notification.innerHTML = "💡 Tip: Check out my new project on GitHub!";
+      notification.innerHTML = "Tip: Check out my new project on GitHub!";
       notification.style.display = "block";
     }, 3000);
 
@@ -308,12 +308,12 @@ submitBtn.addEventListener("click", function(event) {
       event.preventDefault();
 
       //Shows "sending message..." 
-      statusMessage.textContent = "📨 Sending message...";
+      statusMessage.textContent = "Sending message...";
       statusMessage.style.color = "blue";
 
       //2.5-second delay before confirmation
       setTimeout(() => {
-        statusMessage.textContent = "✅ Message sent successfully!";
+        statusMessage.textContent = "Message sent successfully!";
         statusMessage.style.color = "green";
       }, 2500);
     });
@@ -322,3 +322,4 @@ submitBtn.addEventListener("click", function(event) {
     </script>
 </body>
 </html>
+
